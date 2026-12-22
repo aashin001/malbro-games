@@ -11,7 +11,7 @@ import PageShell from './components/PageShell';
 import Home from './pages/Home';
 import About from './pages/About';
 import Game from './pages/Game';
-import Team from './pages/Team';
+// import Team from './pages/Team';
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
 
@@ -48,7 +48,7 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/game" element={<Game />} />
-            <Route path="/team" element={<Team />} />
+            {/* <Route path="/team" element={<Team />} /> */}
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

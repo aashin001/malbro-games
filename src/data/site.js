@@ -16,7 +16,7 @@ export const nav = [
   { path: '/', label: 'Home'},
   { path: '/about', label: 'About' },
   { path: '/game', label: 'Upcoming'},
-  { path: '/team', label: 'Team'},
+  // { path: '/team', label: 'Team'},
 ];
 
 export const about = {
